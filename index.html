@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Weather</h1>
+    <form id="search-form">
+      <input type="text" id="city-input" placeholder="Enter a city, e.g. Ibadan" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+    <p id="message" class="message" role="alert"></p>
+    <section id="result" class="result hidden">
+      <h2 id="city-name"></h2>
+      <img id="icon" alt="">
+      <p id="temp" class="temp"></p>
+      <p id="condition" class="condition"></p>
+      <div class="details">
+        <p>Humidity<br><strong id="humidity"></strong></p>
+        <p>Wind speed<br><strong id="wind"></strong></p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
