@@ -14,4 +14,4 @@ Search any city and see its temperature, humidity, wind speed and condition icon
 - Code split into small functions: `validateCity`, `fetchWeather`, `displayWeather`
 
 ## Live URL
-(add your deployed link here)
+https://alexcodex123.github.io/TXON_03/
